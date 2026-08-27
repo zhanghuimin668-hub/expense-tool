@@ -1,0 +1,13 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# PyInstaller 构建产物（二进制，不入库）
+build/
+dist/
+
+# 临时文件
+*.tmp
+.DS_Store
+Thumbs.db
